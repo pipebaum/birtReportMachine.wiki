@@ -1,0 +1,1 @@
+You can dictate the port Tomcat listens on by editing conf/server.xml in the Tomcat directory.  By default Tomcat listens on port 8080.  You can search in server.xml for '<Connector port="8080"' and change 8080 to the port number of your choice.
