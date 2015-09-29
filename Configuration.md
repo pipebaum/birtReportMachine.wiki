@@ -6,4 +6,4 @@ You should create a user and password for the BIRT Machine REST Server.  Do this
 <user username="steve" password="foobar" roles="manager-gui,report"/>
 ```
 
-The manager-gui role allows steve to access the Tomcat manager page located at /manager/html.  The report role allows steve to access the BIRT Machine REST Server.
+The manager-gui role allows steve to access the Tomcat manager page located at /manager/html.  The report role allows steve to access the BIRT Machine REST Server.  This change also requires restarting Tomcat.
