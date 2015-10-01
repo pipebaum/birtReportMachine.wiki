@@ -4,10 +4,16 @@ It is necessary to tell the server where to write temporary files.  Do this by d
 
 org.eclipse.birt.rip.resource.dir
 
-You can do that by adding a line to the beginning of tomcat/bin/startup.sh.  Following is an example:
+You can do that by adding a line to the beginning of tomcat/bin/startup.sh.  Following is an example for Linux:
 
 ```
 export CATALINA_OPTS="-Xms128m -Xmx512m -XX:MaxPermSize=256m  -Dorg.eclipse.birt.rip.resource.dir=/home/steve/Clients/Innovent/org.eclipse.birt.rip.resource"
+```
+
+and for Windows:
+
+```
+set "CATALINA_OPTS=-Xms128m -Xmx512m -XX:MaxPermSize=256m  -Dorg.eclipse.birt.rip.resource.dir=/home/steve/Clients/Innovent/org.eclipse.birt.rip.resource"
 ```
 
 The -Xms, -Xmx and -XX:MaxPermSize parameters give the server a little extra memory to play with since it wil be generating BIRT reports.
