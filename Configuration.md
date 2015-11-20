@@ -24,7 +24,7 @@ You can dictate the port Tomcat listens on by editing conf/server.xml in the Tom
 
 ###Setting the user and password
 
-You should create a user and password for the BIRT Machine REST Server.  Do this by editing conf/tomcat-users.xml.  It contains instructions but here is an example line to add to the end of the file:
+You should create a user and password for the BIRT Machine REST Server.  Do this by editing conf/tomcat-users.xml.  It contains instructions but here is an example line to add near the end of the file, just above the end tag for tomcat-users:
 
 ```
 <user username="steve" password="foobar" roles="manager-gui,report"/>
